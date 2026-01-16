@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="X-UA-Compatible" content="ie=edge">
+  <title>Calcule seu IMC</title>
+  <link rel="stylesheet" href="./assets/css/style.css">
+</head>
+
+<body>
+
+  <section class="container">
+    <h1>Tabela IMC</h1>
+    
+    <div class="container-inline">
+      <p>
+      <span class="negrito">IMC</span><br>
+      Menos do que 18,5<br>
+      Entre 18,5 e 24,9<br>
+      Entre 25 e 29,9<br>
+      Entre 30 e 34,9<br>
+      Entre 35 e 39,9<br>
+      Mais do que 40
+      </p> 
+      <p>
+      <span class="negrito">Resultado</span><br>
+      Abaixo do peso<br>
+      Peso Normal<br>
+      Sobrepeso<br>
+      Obesidade grau 1<br>
+      Obesidade grau 2<br>
+      Obesidade grau 3<br>
+      </p>
+    </div>
+
+    <h2>Calcule seu IMC</h2>
+
+    <form action="">
+      <label for="imput-peso">Peso:</label>
+      <input type="text" id="imput-peso">
+
+      <label for="imput-altura">Altura:</label>
+      <input type="text" id="imput-altura">
+
+      <button>Calcular</button>
+    </form>
+    <div id="resultado"></div>
+    <div id="resultado-invalido"></div>
+  </section>
+
+  <script src="./assets/js/main.js"></script>
+</body>
+
+</html>
